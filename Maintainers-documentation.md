@@ -4,7 +4,7 @@
 - Run `./external/docker-keeper/keeper.py write-artifacts`
 - Inspect the `generated/*` files
 
-## How to install missing PyPI dependencies on macOS
+## How to install missing PyPI dependencies
 
 If one get the `ModuleNotFoundError: No module named 'requests':
 
