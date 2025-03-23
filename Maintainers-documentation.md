@@ -6,7 +6,7 @@
 
 ## How to install missing PyPI dependencies
 
-If one get the `ModuleNotFoundError: No module named 'requests':
+If one gets the `ModuleNotFoundError: No module named 'requests':
 
 ```sh
 cd .../docker-rocq
