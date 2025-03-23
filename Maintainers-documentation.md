@@ -1,7 +1,7 @@
 ## How to locally test a docker-rocq PR
 
 - Update the `images.yml` file
-- Run `./external/docker-keeper keeper.py`
+- Run `./external/docker-keeper/keeper.py write-artifacts`
 - Inspect the `generated/*` files
 
 ## How to install missing PyPI dependencies on macOS
